@@ -1,0 +1,7 @@
+build
+*.exe
+compile_commands.json
+.zed
+.clangd
+CMakeUserPresets.json
+vcpkg_installed

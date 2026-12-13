@@ -1,0 +1,35 @@
+{
+ "version": 2,
+ "configurePresets": [
+   {
+     "name": "source",
+     "description": "Just inherited by base presets",
+     "binaryDir": "build",
+     "cacheVariables": {
+       "CMAKE_TOOLCHAIN_FILE": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
+     },
+     "hidden": true
+   },
+   {
+     "name": "base-dev",
+     "description": "Build for developement",
+     "inherits": ["source"],
+     "cacheVariables": {
+       "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+       "CMAKE_BUILD_TYPE": "Debug",
+       "DEV_MODE": "ON"
+     },
+     "hidden": true
+   },
+   {
+     "name": "base-prod",
+     "description": "Build for developement",
+     "inherits": ["source"],
+     "cacheVariables": {
+       "CMAKE_BUILD_TYPE": "Release",
+       "DEV_MODE": "OFF"
+     },
+     "hidden": true
+   }
+ ]
+}
