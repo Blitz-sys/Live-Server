@@ -13,6 +13,6 @@ USAGE:
 -----
 - This is currently not usable as it is not in nightly yet
 
-If you wish to contribute read [CONTRIBUTING.md](docs/CONTRIBUTING.md)
+If you wish to contribute read [CONTRIBUTING](docs/CONTRIBUTING.md)
 
 *For any information you can email me or contact me some other way like leaving a comment*
