@@ -5,3 +5,4 @@ compile_commands.json
 .clangd
 CMakeUserPresets.json
 vcpkg_installed
+test
